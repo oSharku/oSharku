@@ -30,4 +30,4 @@ I build practical AI prototypes, computer vision experiments, local LLM workflow
 - Designing the **KV Sepang Industrial Preparation Program (IPP)** platform (Next.js PWA + Supabase + Gemini API mock interview flow).
 
 ## Location
-- Kajang / Sepang, Selangor, Malaysia — open to hybrid or on-site **AI / Software Developer Internships** in Klang Valley starting **March 2027**.
+- Kajang / Sepang, Selangor, Malaysia — open to hybrid or on-site **AI / Software Developer Internships** starting **March 2027**.
